@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/mobile.css" />
+    <title>Portal News</title>
+  </head>
+  <body>
+    <div class="container" id="container">
+      <header class="header">
+        <hr />
+        <div class="header__boxing">
+          <a href="#" class="header__link"
+            ><img class="header__foto" src="img/header.png"
+          /></a>
+          <div class="header__box">
+            <button id="darkMode" class="button_sleep button">
+              <img id="darkMode" class="img__sleep" src="img/sleep.png" />
+            </button>
+            <button id="lightMode" class="button__light button">
+              <img id="lightMode" class="img__light" src="img/light.png" />
+            </button>
+            <button class="button__poshuk button">
+              <img class="img__poshuk" src="img/poshuk.png" />
+            </button>
+          </div>
+        </div>
+        <hr />
+        <h1 class="hero__title">Portal News</h1>
+        <hr />
+        <nav class="navigation">
+          <button type="button" class="button__burger">
+            <img src="img/burger.png" class="iconMenu" alt="menu" />
+          </button>
+
+          <ul class="navigation__list">
+            <li class="navigation__item">
+              <a href="#" class="navigation__link">Світові новини</a>
+            </li>
+            <li class="navigation__item">
+              <a href="#" class="navigation__link">Політика</a>
+            </li>
+            <li class="navigation__item">
+              <a href="#" class="navigation__link">Бізнес</a>
+            </li>
+            <li class="navigation__item">
+              <a href="#" class="navigation__link">технології</a>
+            </li>
+            <li class="navigation__item">
+              <a href="#" class="navigation__link">Здоров'я</a>
+            </li>
+            <li class="navigation__item">
+              <a href="#" class="navigation__link">спорт</a>
+            </li>
+            <li class="navigation__item">
+              <a href="#" class="navigation__link">Культура</a>
+            </li>
+            <li class="navigation__item">
+              <a href="#" class="navigation__link">Подкаст</a>
+            </li>
+          </ul>
+        </nav>
+        <hr />
+      </header>
+      <main class="main">
+        <section class="article">
+          <div class="article__container">
+            <div class="article__image">
+              <img
+                class="article__img"
+                src="img/Ivano-Frankovsk.jpg"
+                alt="Building"
+              />
+            </div>
+            <div class="article__content">
+              <h2 class="article__title">
+                Мій Франківськ — новини району та історія міста
+              </h2>
+              <p class="article__text">
+                Чим живе сучасний Франківськ і що приховують його старі вулиці?
+                Читайте більше на сайті.
+              </p>
+              <a href="news.html" class="article__button"
+                >Прочитати статтю<img
+                  class="img__strilka"
+                  src="img/strilka.png"
+              /></a>
+            </div>
+          </div>
+        </section>
+        <div class="page-wrapper">
+          <aside class="main-aside">
+            <h1>НОВИНИ</h1>
+            <div class="sort-icon"></div>
+            <div class="grid-container">
+              <article class="featured-card">
+                <div class="image-container">
+                  <img src="img/people.png" alt="News" />
+                  <div class="overlay-box">
+                    <span class="date">Mar 30, 2021</span>
+                    <h2><a href="#">НОВИНИ СВІТУ</a></h2>
+                    <p>
+                      Економічна політика формує міжнародні ринки. Економічна
+                      політика формує міжнародні ринки.
+                    </p>
+                  </div>
+                </div>
+              </article>
+              <article class="featured-card">
+                <div class="image-container">
+                  <img src="img/people2.png" alt="Politics" />
+                  <div class="overlay-box">
+                    <span class="date">Mar 30, 2021</span>
+                    <h2><a href="#">ПОЛІТИКА</a></h2>
+                    <p>
+                      Впливають на чесність та майбутнє професійного спорту.
+                      Впливають на чесність та майбутнє професійного спорту.
+                    </p>
+                  </div>
+                </div>
+              </article>
+              <aside class="sidebar">
+                <div class="side-item">
+                  <img src="img/bisnes.jfif" alt="biz" />
+                  <div class="side-content">
+                    <h3><a href="#">БІЗНЕС</a></h3>
+                    <p>
+                      Вплинути на цілісність та майбутнє професійного спорту
+                    </p>
+                  </div>
+                </div>
+                <div class="side-item">
+                  <img src="img/techno.png" alt="tech" />
+                  <div class="side-content">
+                    <h3><a href="#">ТЕХНОЛОГІЇ</a></h3>
+                    <p>
+                      Найновіші тенденції у сфері штучного інтелекту та
+                      інновацій
+                    </p>
+                  </div>
+                </div>
+                <div class="side-item">
+                  <img src="img/zdorowa.jpg" alt="health" />
+                  <div class="side-content">
+                    <h3><a href="#">ЗДОРОВ'Я</a></h3>
+                    <p>Аналіз наслідків глобальної політики охорони здоров'я</p>
+                  </div>
+                </div>
+                <div class="side-item">
+                  <img src="img/sport.jfif" alt="sports" />
+                  <div class="side-content">
+                    <h3><a href="#">СПОРТ</a></h3>
+                    <p>
+                      Вплинути на цілісність та майбутнє професійного спорту
+                    </p>
+                  </div>
+                </div>
+              </aside>
+            </div>
+          </aside>
+        </div>
+      </main>
+      <footer class="footer">
+        <div class="footer__content">
+          <div class="footer__logo">
+            <img src="img/header.png" alt="Logo" class="footer__logotip" />
+          </div>
+          <div class="footer__social">
+            <span class="footer__text">ПРИЄДНУЙТЕСЯ</span>
+            <div class="footer__icons">
+              <ul class="footer__ul">
+                <li class="footer__li">
+                  <img class="footer__img" src="img/inst.png" alt="Instagram" />
+                </li>
+                <li class="footer__li"><img src="img/in.png" alt="Inst" /></li>
+                <li class="footer__li">
+                  <img src="img/you.png" alt="YouTube" />
+                </li>
+                <li class="footer__li">
+                  <img src="img/tw.png" alt="Twitter" />
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="footer__subscribe">
+            <span class="footer__text">ПІДПИСАТИСЯ</span>
+            <form class="footer__form">
+              <input type="email" placeholder="Email" class="footer__input" />
+              <button class="footer__btn">→</button>
+            </form>
+          </div>
+        </div>
+        <p class="footer__copy">© 2026 The News</p>
+      </footer>
+      <div class="overlay" id="overlay">
+        <div class="box">
+          <p>
+            Поки ви перебуваєте на нашому веб-сайті та читаєте новини, ми
+            використовуємо ваші файли cookie. Сподіваємося, ви не заперечуєте.
+          </p>
+          <button class="button__over">Погоджуюсь</button>
+          <button class="button__close">Відхилити</button>
+        </div>
+      </div>
+      <button class="upButton"><img src="img/upButton.png" alt="" /></button>
+    </div>
+    <script src="js/script.js" type="module"></script>
+    <script src="js/cockie.js" type="module"></script>
+    <script src="js/upButton.js" type="module"></script>
+    <!-- <script src="js/like.js" type="module"></script> -->
+    <!-- <script src="js/comment.js" type="module"></script> -->
+    <script src="js/burger.js" type="module"></script>
+  </body>
+</html>
